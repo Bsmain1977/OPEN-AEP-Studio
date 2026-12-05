@@ -1,0 +1,16 @@
+[plugin]
+id = "org.openaep.studio"
+name = "OPEN AEP Studio"
+version = "0.1.0"
+description = "Outils de conception des réseaux AEP"
+author = "OPEN AEP Studio"
+license = "GPL-3.0-only"
+repository = "YOUR_GITHUB_ACCOUNT/OPEN-AEP-Studio"
+
+[opencad]
+api_version = 33
+rustc_version = "__RUSTC_VERSION__"
+acadrust_source = "__ACADRUST_SOURCE__"
+ribbon_order = 60
+command_prefixes = ["AEP_"]
+xdata_apps = ["OPENAEP"]
