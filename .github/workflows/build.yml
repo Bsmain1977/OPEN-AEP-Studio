@@ -1,0 +1,31 @@
+
+name: Build OPEN AEP Studio
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build OPEN AEP Studio
+        run: cargo build --release
+
+      - name: Upload compiled plugin
+        uses: actions/upload-artifact@v4
+        with:
+          name: OPEN-AEP-Studio-Windows
+          path: target/release/open_aep_studio.dll
