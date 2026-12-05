@@ -1,0 +1,13 @@
+[package]
+name = "open-aep-studio"
+version = "0.1.0"
+edition = "2021"
+description = "OPEN AEP Studio for Open CAD Studio"
+license = "GPL-3.0-only"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+ocs_plugin_api = { git = "https://github.com/HakanSeven12/OpenCADStudio", tag = "v2026.48", features = ["host"] }
+acadrust = { package = "acadrust", git = "https://github.com/hakanaktt/acadrust.git", rev = "b4406bf5f00f113e8580e32c3ff8095b1d1bf322" }
